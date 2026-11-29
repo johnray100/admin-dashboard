@@ -21,3 +21,6 @@ In production, configure the web server to proxy the reports path to the
 backend. Alternatively, set `VITE_API_BASE_URL` to the backend's API base URL at
 build time and configure backend CORS. Vite exposes `VITE_` variables to the
 browser; never put credentials or secrets in them.
+
+
+<img width="1895" height="973" alt="image" src="https://github.com/user-attachments/assets/33bbb594-694b-429f-b419-55359053a5c7" />
